@@ -6,6 +6,10 @@ This document provides commentary on how the [Joshua Decoder Tika Translation Im
 
 # Prerequisites
 
+ * [iPReS](https://github.com/lewismc/ipres)
+ * [Joshua Decoder](http://joshua-decoder.org/)
+ * [Apache Tika](http://tika.apache.org)
+
 # Procedure
 
 # Gotchas
