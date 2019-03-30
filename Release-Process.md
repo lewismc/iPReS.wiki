@@ -43,7 +43,7 @@ Community
 Please report any issues to the iPReS issue tracker at [2].
 
 License
-Podaacpy is licensed permissively under the Apache License v2.0, more information can be found at [3].
+iPReS is licensed permissively under the Apache License v2.0, more information can be found at [3].
 
 Best
 Lewis
